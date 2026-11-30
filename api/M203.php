@@ -311,9 +311,46 @@
                     
                 </div>
             </div>
-            
-            
-           
+            <!-- MongoDB Workshop 1 -->
+            <div class="card">
+                <span class="card-number">9</span>
+                <div>
+                    <div class="card-icon"><i class="fas fa-database"></i></div>
+                    <h3>Workshop 1 - MongoDB</h3>
+                </div>
+                <div class="card-buttons">
+                    <a href="/docs/M203/Rapport%20Atelier%201%20MongoDB.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-github">
+                        <i class="fas fa-file-pdf"></i>View
+                    </a>
+                </div>
+            </div>
+            <!-- MongoDB Workshop 2 -->
+            <div class="card">
+                <span class="card-number">10</span>
+                <div>
+                    <div class="card-icon"><i class="fas fa-database"></i></div>
+                    <h3>Workshop 2 - MongoDB</h3>
+                </div>
+                <div class="card-buttons">
+                    <a href="/docs/M203/Rapport%20Atelier%202%20MongoDB.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-github">
+                        <i class="fas fa-file-pdf"></i>View
+                    </a>
+                </div>
+            </div>
+            <!-- MongoDB Workshop 3 -->
+            <div class="card">
+                <span class="card-number">11</span>
+                <div>
+                    <div class="card-icon"><i class="fas fa-database"></i></div>
+                    <h3>Workshop 3 - MongoDB</h3>
+                </div>
+                <div class="card-buttons">
+                    <a href="/docs/M203/Rapport%20Atelier%203%20MongoDB.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-github">
+                        <i class="fas fa-file-pdf"></i>View
+                    </a>
+                </div>
+            </div>
+
             
 
             
