@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Noura El Hamioui - Portfolio</title>
+    <title>Noura El Hamioui – Portfolio</title>
 
 
     <style>
@@ -2095,29 +2095,29 @@
                 </div>
 
                 <h1>
-                    Welcome to<br>
-                    my Portfolio<br>
-                    <span>Website</span>
+                    Bienvenue sur<br>
+                    mon portfolio<br>
+                    <span>en ligne</span>
                 </h1>
 
                 <p class="description">
-                    I am Noura El Hamioui, a digital development student.
-                    Welcome to my personal space, where I showcase my skills and projects.
+                    Je suis Noura El Hamioui, étudiante en développement digital.
+                    Bienvenue dans mon espace, où je présente mes compétences et mes projets.
                 </p>
 
-                <div class="status">LIVE STATUS</div>
+                <div class="status">STATUT EN DIRECT</div>
             </div>
 
             <!-- RIGHT -->
             <div class="right">
                 <div class="top">
-                    <span>CORE UI</span>
-                    <span class="online">ONLINE</span>
+                    <span>INTERFACE PRINCIPALE</span>
+                    <span class="online">EN LIGNE</span>
                 </div>
 
                 <div class="circle-area">
                     <div class="circle">
-                        <span class="welcome">WELCOME</span>
+                        <span class="welcome">BIENVENUE</span>
                     </div>
                 </div>
 
@@ -2146,11 +2146,11 @@
             </div>
 
             <div class="nav-links">
-                <a href="#home" class="active">Home</a>
-                <a href="#about">About</a>
+                <a href="#home" class="active">Accueil</a>
+                <a href="#about">À propos</a>
                 <a href="#modules">Modules</a>
-                <a href="#projects">Projects</a>
-                <a href="#skills">Skills</a>
+                <a href="#projects">Projets</a>
+                <a href="#skills">Compétences</a>
                 <a href="#contact">Contact</a>
             </div>
         </nav>
@@ -2159,7 +2159,7 @@
         <div class="home-container">
             <!-- LEFT -->
             <div class="home-text">
-                <p class="hello">HELLO, I'M</p>
+                <p class="hello">BONJOUR, JE SUIS</p>
 
                 <h1>
                     Noura<br>
@@ -2167,22 +2167,22 @@
                 </h1>
 
                 <h2>
-                    Full-Stack Digital Development Student
+                    Étudiante en développement digital full stack
                 </h2>
 
                 <p class="description">
-                    Welcome to my portfolio. I am a digital development student
-                    interested in creating modern, interactive, responsive websites.
+                    Bienvenue sur mon portfolio. Je suis étudiante en développement digital
+                    et je m’intéresse à la création de sites modernes, interactifs et adaptatifs.
                 </p>
 
                 <!-- BUTTONS -->
                 <div class="home-buttons">
                     <a href="#projects" class="btn btn-main">
-                        View My Projects
+                        Voir mes projets
                     </a>
 
                     <a href="/docs/CV_Noura_El_Hamioui.pdf" class="btn btn-outline" target="_blank" rel="noopener" download>
-                        Download CV
+                        Télécharger mon CV
                     </a>
                 </div>
 
@@ -2207,35 +2207,35 @@
             <!-- LEFT SIDE -->
             <div class="about-content">
                 <p class="about-small-title">
-                    GET TO KNOW ME
+                    APPRENEZ À ME CONNAÎTRE
                 </p>
 
                 <h2 class="about-title">
-                    About <span>Me</span>
+                    À propos <span>de moi</span>
                 </h2>
 
                 <h3>
-                    Full-Stack Digital Development Student
+                    Étudiante en développement digital full stack
                 </h3>
 
                 <p>
-                    My name is Noura El Hamioui, and I am a second-year student
-                    in Full-Stack Digital Development at ISMONTIC in Tangier.
+                    Je m’appelle Noura El Hamioui et je suis en deuxième année
+                    de développement digital full stack à l’ISMONTIC de Tanger.
                 </p>
 
                 <p>
-                    I am passionate about creating modern websites and especially
-                    enjoy discovering and exploring the world of digital development.
+                    Passionnée par la création de sites modernes, j’aime particulièrement
+                    découvrir et explorer le domaine du développement digital.
                 </p>
 
                 <p>
-                    I am still learning and constantly working to develop my skills,
-                    creativity, and approach to designing web projects.
+                    J’apprends encore et travaille constamment à développer mes compétences,
+                    ma créativité et ma façon de concevoir des projets web.
                 </p>
 
                 <p>
-                    My goal is to keep learning, enter the professional world,
-                    and develop my own projects in the future.
+                    Mon objectif est de continuer à apprendre, d’intégrer le monde professionnel
+                    et de réaliser mes propres projets à l’avenir.
                 </p>
 
                 <!-- INFOS -->
@@ -2243,9 +2243,9 @@
                     <div class="about-card">
                         <div class="card-icon">🎓</div>
                         <div>
-                            <h4>Education</h4>
+                            <h4>Formation</h4>
                             <p>
-                                Digital Development<br>
+                                Développement digital<br>
                                 Full Stack<br>
                                 ISMONTIC Tanger
                             </p>
@@ -2255,9 +2255,9 @@
                     <div class="about-card">
                         <div class="card-icon">📍</div>
                         <div>
-                            <h4>Location</h4>
+                            <h4>Localisation</h4>
                             <p>
-                                Tangier, Morocco
+                                Tanger, Maroc
                             </p>
                         </div>
                     </div>
@@ -2265,10 +2265,10 @@
                     <div class="about-card">
                         <div class="card-icon">🎯</div>
                         <div>
-                            <h4>Goal</h4>
+                            <h4>Objectif</h4>
                             <p>
-                                Work on and develop
-                                my own projects
+                                Concevoir et développer
+                                mes propres projets
                             </p>
                         </div>
                     </div>
@@ -2289,7 +2289,7 @@
                 <div class="student-badge">
                     <span>🎓</span>
                     <div>
-                        <strong>Second Year</strong>
+                        <strong>Deuxième année</strong>
                         <small>ISMONTIC Tanger</small>
                     </div>
                 </div>
@@ -2308,16 +2308,16 @@
     <div class="modules-header">
 
         <p class="modules-small-title">
-            MY LEARNING PATH
+            MON PARCOURS D’APPRENTISSAGE
         </p>
 
         <h2 class="modules-title">
-            My <span>Modules</span>
+            Mes <span>modules</span>
         </h2>
 
         <p class="modules-subtitle">
-            The technical modules I am studying this year in my Full-Stack
-            Digital Development program at ISMONTIC in Tangier.
+            Les modules techniques que j’étudie cette année dans ma formation
+            en développement digital à l’ISMONTIC de Tanger.
         </p>
 
     </div>
@@ -2336,14 +2336,14 @@
             </div>
 
             <h3>
-                Web Project Preparation
+                Préparation de projet web
             </h3>
 
             <p>
-                Preparing and organizing a project in the field of web development.
+                Préparer et organiser un projet dans le domaine du développement web.
             </p>
 
-            <a href="M201.php" class="module-code">View Details</a>
+            <a href="M201.php" class="module-code">Voir les détails</a>
 
         </div>
 
@@ -2359,14 +2359,14 @@
             </div>
 
             <h3>
-                Project Management
+                Gestion de projet
             </h3>
 
             <p>
-                Learn project management fundamentals, effective planning, and agile methods for guiding teams.
+                Découvrir les bases de la gestion de projet, la planification et les méthodes agiles.
             </p>
 
-            <a href="M202.php" class="module-code">View Details</a>
+            <a href="M202.php" class="module-code">Voir les détails</a>
 
         </div>
 
@@ -2382,14 +2382,14 @@
             </div>
 
             <h3>
-                Data Management
+                Gestion des données
             </h3>
 
             <p>
-                Study and manage data for software applications.
+                Étudier et gérer les données des applications logicielles.
             </p>
 
-            <a href="M203.php" class="module-code">View Details</a>
+            <a href="M203.php" class="module-code">Voir les détails</a>
             
         </div>
 
@@ -2405,17 +2405,17 @@
             </div>
 
             <h3>
-                Front-End Development
+                Développement front-end
             </h3>
 
             <p>
-                Create interfaces and develop the user-facing parts of web applications.
+                Créer des interfaces et développer la partie visible des applications web.
             </p>
 
             <span class="module-code">
                 M204
             </span>
-            <span class="module-code module-pending">Coming Up</span>
+            <span class="module-code module-pending">À venir</span>
 
         </div>
 
@@ -2431,17 +2431,17 @@
             </div>
 
             <h3>
-                Back-End Development
+                Développement back-end
             </h3>
 
             <p>
-                Explore server-side development and the logic behind web applications.
+                Découvrir le développement côté serveur et la logique des applications web.
             </p>
 
             <span class="module-code">
                 M205
             </span>
-            <span class="module-code module-pending">Coming Up</span>
+            <span class="module-code module-pending">À venir</span>
 
         </div>
 
@@ -2457,17 +2457,17 @@
             </div>
 
             <h3>
-                Cloud-Native Applications
+                Applications natives du cloud
             </h3>
 
             <p>
-                Explore the creation and development of cloud-native applications.
+                Découvrir la conception et le développement d’applications natives du cloud.
             </p>
 
             <span class="module-code">
                 M206
             </span>
-            <span class="module-code module-pending">Coming Up</span>
+            <span class="module-code module-pending">À venir</span>
 
         </div>
 
@@ -2481,10 +2481,10 @@
         <div>
 
             <h3>
-                Always Growing
+                Toujours en progression
             </h3>
 
-            <p>Every module is a new step in my learning journey.</p>
+            <p>Chaque module est une nouvelle étape de mon parcours d’apprentissage.</p>
 
         </div>
 
@@ -2502,16 +2502,16 @@
     <div class="projects-header">
 
         <p class="projects-small-title">
-            MY WORK
+            MES RÉALISATIONS
         </p>
 
         <h2>
-            Featured <span>Projects</span>
+            Projets <span>à la une</span>
         </h2>
 
         <p class="projects-intro">
-            A showcase of my recent projects demonstrating my skills
-            in web development, modern interfaces and creative problem-solving.
+            Découvrez mes projets récents, qui illustrent mes compétences
+            en développement web, conception d’interfaces modernes et résolution créative de problèmes.
         </p>
 
     </div>
@@ -2525,17 +2525,17 @@
 
             <div class="project-image">
                 <img src="/images/Acheto.jpeg"
-                     alt="E-Commerce Website">
+                     alt="Site de commerce en ligne">
             </div>
 
             <h3>
-                Acheto-Classified Ads Platform
+                Acheto – Plateforme de petites annonces
             </h3>
 
             <p>
-                A complete classified ads web application built under the branding Acheto.
-                Features UML modeling, database design, advanced filtering, 
-                and dedicated control panels for users and admins.
+                Une application complète de petites annonces conçue sous la marque Acheto.
+                Elle comprend une modélisation UML, une base de données, des filtres avancés,
+                ainsi que des espaces dédiés aux utilisateurs et aux administrateurs.
             </p>
 
             <div class="project-tags">
@@ -2549,7 +2549,7 @@
                 <a href="https://acheto-6yzg7meac-norahamioui761-pixels-projects.vercel.app/"
                    target="_blank"
                    class="project-btn demo-btn">
-                    Live Demo
+                    Voir le site
                 </a>
 
             </div>
@@ -2560,17 +2560,17 @@
 
             <div class="project-image">
                 <img src="/images/Elys.jpeg"
-                     alt="E-Commerce Website">
+                     alt="Boutique de mode en ligne">
             </div>
 
             <h3>
-                ELYS-Online Fashion Store
+                ELYS – Boutique de mode en ligne
             </h3>
 
             <p>
-                A modern fashion e-commerce platform built under the ELYS brand,
-                 allowing users to browse clothing collections, 
-                 filter products, and enjoy a seamless online shopping experience.
+                Une boutique de mode en ligne moderne créée sous la marque ELYS,
+                qui permet de parcourir des collections de vêtements,
+                filtrer les articles et profiter d’une expérience d’achat fluide.
             </p>
 
             <div class="project-tags">
@@ -2584,7 +2584,7 @@
                 <a href="https://elys-sit.vercel.app"
                    target="_blank"
                    class="project-btn demo-btn">
-                    Live Demo
+                    Voir le site
                 </a>
 
             </div>
@@ -2605,11 +2605,11 @@
 <section id="skills" class="skills-section">
 
     <div class="skills-header">
-        <span class="section-label">MY EXPERTISE</span>
-        <h2>My <span>Skills</span></h2>
+        <span class="section-label">MES COMPÉTENCES</span>
+        <h2>Mes <span>compétences</span></h2>
         <p>
-            The skills I am developing during my Full-Stack
-            Digital Development studies.
+            Les compétences que je développe dans le cadre de mes études
+            en développement digital full stack.
         </p>
     </div>
 
@@ -2620,8 +2620,8 @@
             <div class="category-title">
                 <div class="category-icon">💻</div>
                 <div>
-                    <h3>Development</h3>
-                    <p>Web & Programming</p>
+                    <h3>Développement</h3>
+                    <p>Web et programmation</p>
                 </div>
             </div>
 
@@ -2692,8 +2692,8 @@
             <div class="category-title">
                 <div class="category-icon">🗄️</div>
                 <div>
-                    <h3>Databases & Modeling</h3>
-                    <p>Data & UML</p>
+                    <h3>Bases de données et modélisation</h3>
+                    <p>Données et UML</p>
                 </div>
             </div>
 
@@ -2744,8 +2744,8 @@
             <div class="category-title">
                 <div class="category-icon">🛠️</div>
                 <div>
-                    <h3>Tools</h3>
-                    <p>Software & Productivity</p>
+                    <h3>Outils</h3>
+                    <p>Logiciels et productivité</p>
                 </div>
             </div>
 
@@ -2826,14 +2826,14 @@
             <div class="category-title">
                 <div class="category-icon">🌍</div>
                 <div>
-                    <h3>Languages</h3>
-                    <p>Languages</p>
+                    <h3>Langues</h3>
+                    <p>Langues parlées</p>
                 </div>
             </div>
 
             <div class="skill-card">
                 <div class="skill-info">
-                    <span>Arabic</span>
+                    <span>Arabe</span>
                     <span>100%</span>
                 </div>
                 <div class="progress">
@@ -2843,7 +2843,7 @@
 
             <div class="skill-card">
                 <div class="skill-info">
-                    <span>French</span>
+                    <span>Français</span>
                     <span>65%</span>
                 </div>
                 <div class="progress">
@@ -2853,7 +2853,7 @@
 
             <div class="skill-card">
                 <div class="skill-info">
-                    <span>English</span>
+                    <span>Anglais</span>
                     <span>55%</span>
                 </div>
                 <div class="progress">
@@ -2868,14 +2868,14 @@
             <div class="category-title">
                 <div class="category-icon">🤝</div>
                 <div>
-                    <h3>Soft Skills</h3>
-                    <p>Personal Skills</p>
+                    <h3>Savoir-être</h3>
+                    <p>Compétences personnelles</p>
                 </div>
             </div>
 
             <div class="skill-card">
                 <div class="skill-info">
-                    <span>Teamwork</span>
+                    <span>Travail en équipe</span>
                     <span>85%</span>
                 </div>
                 <div class="progress">
@@ -2895,7 +2895,7 @@
 
             <div class="skill-card">
                 <div class="skill-info">
-                    <span>Organization</span>
+                    <span>Organisation</span>
                     <span>80%</span>
                 </div>
                 <div class="progress">
@@ -2905,7 +2905,7 @@
 
             <div class="skill-card">
                 <div class="skill-info">
-                    <span>Time Management</span>
+                    <span>Gestion du temps</span>
                     <span>70%</span>
                 </div>
                 <div class="progress">
@@ -2915,7 +2915,7 @@
 
             <div class="skill-card">
                 <div class="skill-info">
-                    <span>Adaptability</span>
+                    <span>Adaptabilité</span>
                     <span>80%</span>
                 </div>
                 <div class="progress">
@@ -2925,7 +2925,7 @@
 
             <div class="skill-card">
                 <div class="skill-info">
-                    <span>Problem-Solving</span>
+                    <span>Résolution de problèmes</span>
                     <span>70%</span>
                 </div>
                 <div class="progress">
@@ -2940,9 +2940,9 @@
 <section id="contact" class="contact-section">
 
     <div class="contact-header">
-        <span class="section-label">GET IN TOUCH</span>
-        <h2>Contact <span>Me</span></h2>
-        <p>Have a project, a question, or simply want to connect? Feel free to get in touch.</p>
+        <span class="section-label">ENTRONS EN CONTACT</span>
+        <h2>Me <span>contacter</span></h2>
+        <p>Un projet, une question ou simplement envie d’échanger ? N’hésitez pas à me contacter.</p>
     </div>
 
     <div class="contact-container">
@@ -2953,7 +2953,7 @@
             <div class="contact-card">
                 <div class="contact-icon">✉</div>
                 <div>
-                    <h3>Email</h3>
+                    <h3>Courriel</h3>
                     <p>norahamioui761@gmail.com</p>
                 </div>
             </div>
@@ -2961,7 +2961,7 @@
             <div class="contact-card">
                 <div class="contact-icon">📱</div>
                 <div>
-                    <h3>Phone</h3>
+                    <h3>Téléphone</h3>
                     <p>+212 7 02 28 99 33</p>
                 </div>
             </div>
@@ -2969,8 +2969,8 @@
             <div class="contact-card">
                 <div class="contact-icon">📍</div>
                 <div>
-                    <h3>Location</h3>
-                    <p>Tangier, Morocco</p>
+                    <h3>Localisation</h3>
+                    <p>Tanger, Maroc</p>
                 </div>
             </div>
 
@@ -2978,7 +2978,7 @@
                 <div class="contact-icon">in</div>
                 <div>
                     <h3>LinkedIn</h3>
-                    <p><a href="https://www.linkedin.com/in/noura-el-hamioui-b18a863a2/" target="_blank" rel="noopener noreferrer">Visit my LinkedIn profile</a></p>
+                    <p><a href="https://www.linkedin.com/in/noura-el-hamioui-b18a863a2/" target="_blank" rel="noopener noreferrer">Voir mon profil LinkedIn</a></p>
                 </div>
             </div>
 
@@ -2988,28 +2988,28 @@
         <!-- RIGHT SIDE - FORM -->
         <div class="contact-form-box">
 
-            <h3>Send me a message</h3>
+            <h3>Envoyez-moi un message</h3>
 
             <form action="#" method="post">
 
                 <div class="form-row">
 
                     <div class="input-group">
-                        <label>Name</label>
+                        <label>Nom</label>
                         <input
                             type="text"
                             name="name"
-                            placeholder="Your name"
+                            placeholder="Votre nom"
                             required
                         >
                     </div>
 
                     <div class="input-group">
-                        <label>Email</label>
+                        <label>Adresse e-mail</label>
                         <input
                             type="email"
                             name="email"
-                            placeholder="Your email"
+                            placeholder="Votre adresse e-mail"
                             required
                         >
                     </div>
@@ -3017,11 +3017,11 @@
                 </div>
 
                 <div class="input-group">
-                    <label>Subject</label>
+                    <label>Objet</label>
                     <input
                         type="text"
                         name="subject"
-                        placeholder="Message subject"
+                        placeholder="Objet du message"
                     >
                 </div>
 
@@ -3030,13 +3030,13 @@
                     <textarea
                         name="message"
                         rows="6"
-                        placeholder="Write your message..."
+                        placeholder="Écrivez votre message…"
                         required
                     ></textarea>
                 </div>
 
                 <button type="submit" class="send-btn">
-                    Send Message
+                    Envoyer le message
                     <span>➜</span>
                 </button>
 

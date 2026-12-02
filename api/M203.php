@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>M203 - Travaux & Exercices</title>
+    <title>M203 – Travaux et exercices</title>
     <!-- FontAwesome الأيقونات -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <!-- Google Fonts -->
@@ -183,12 +183,12 @@
 
     <div class="container">
         <!-- زر العودة -->
-        <a href="index.php" class="back-btn"><i class="fas fa-arrow-left"></i> Back to Portfolio</a>
+        <a href="index.php" class="back-btn"><i class="fas fa-arrow-left"></i> Retour au portfolio</a>
 
         <!-- عنوان الصفحة -->
         <div class="header-section">
             <span class="title-sub">MODULE M203</span>
-            <h1 class="title-main">Data Management</h1>
+            <h1 class="title-main">Gestion des données</h1>
         </div>
 
         
@@ -204,11 +204,11 @@
                 <span class="card-number">1</span>
                 <div>
                     <div class="card-icon"><i class="fas fa-code"></i></div>
-                    <h3>Workshop 1 - SQL Queries, Calculations, Optimization, and Security</h3>
+                    <h3>Atelier 1 – Requêtes SQL, calculs, optimisation et sécurité</h3>
                 </div>
                 <div class="card-buttons">
                     <a href="/docs/M203/Rapport_Workshop1_SQL.pdf" target="_blank" class="btn btn-github">
-                        <i class="fas fa-file-pdf"></i>View
+                        <i class="fas fa-file-pdf"></i>Consulter
                     </a>
                     
                 </div>
@@ -218,11 +218,11 @@
                 <span class="card-number">2</span>
                 <div>
                     <div class="card-icon"><i class="fas fa-code"></i></div>
-                    <h3>Workshop 2 - MySQL Stored Procedures and Functions</h3>
+                    <h3>Atelier 2 – Procédures stockées et fonctions MySQL</h3>
                 </div>
                 <div class="card-buttons">
                     <a href="/docs/M203/Rapport_Workshop2_MySQL.pdf" target="_blank" class="btn btn-github">
-                        <i class="fas fa-file-pdf"></i>View
+                        <i class="fas fa-file-pdf"></i>Consulter
                     </a>
                     
                 </div>
@@ -232,11 +232,11 @@
                 <span class="card-number">3</span>
                 <div>
                     <div class="card-icon"><i class="fas fa-code"></i></div>
-                    <h3>Workshop 3 - Managing a Training Center with Stored Procedures and Functions</h3>
+                    <h3>Atelier 3 – Gestion d’un centre de formation avec des procédures et fonctions stockées</h3>
                 </div>
                 <div class="card-buttons">
                     <a href="/docs/M203/Rapport_Workshop3.pdf" target="_blank" class="btn btn-github">
-                        <i class="fas fa-file-pdf"></i>View
+                        <i class="fas fa-file-pdf"></i>Consulter
                     </a>
                     
                 </div>
@@ -246,11 +246,11 @@
                 <span class="card-number">4</span>
                 <div>
                     <div class="card-icon"><i class="fas fa-code"></i></div>
-                    <h3>Workshop 4 - MySQL Cursors</h3>
+                    <h3>Atelier 4 – Curseurs MySQL</h3>
                 </div>
                 <div class="card-buttons">
-                    <a href="/docs/M203/Rapport_Workshop4_Curseurs.pdf" target="_blank" class="btn btn-github">
-                        <i class="fas fa-file-pdf"></i>View
+                    <a href="/docs/M203/Rapport_Atelier4_Curseurs.pdf" target="_blank" class="btn btn-github">
+                        <i class="fas fa-file-pdf"></i>Consulter
                     </a>
                     
                 </div>
@@ -260,11 +260,11 @@
                 <span class="card-number">5</span>
                 <div>
                     <div class="card-icon"><i class="fas fa-code"></i></div>
-                    <h3>Workshop 5 - MySQL</h3>
+                    <h3>Atelier 5 – MySQL</h3>
                 </div>
                 <div class="card-buttons">
-                    <a href="/docs/M203/Rapport_Workshop5.pdf" target="_blank" class="btn btn-github">
-                        <i class="fas fa-file-pdf"></i>View
+                    <a href="/docs/M203/Rapport_Atelier5.pdf" target="_blank" class="btn btn-github">
+                        <i class="fas fa-file-pdf"></i>Consulter
                     </a>
                     
                 </div>
@@ -274,11 +274,11 @@
                 <span class="card-number">6</span>
                 <div>
                     <div class="card-icon"><i class="fas fa-code"></i></div>
-                    <h3>Workshop 6 - MySQL Triggers</h3>
+                    <h3>Atelier 6 – Déclencheurs MySQL</h3>
                 </div>
                 <div class="card-buttons">
                     <a href="/docs/M203/Rapport_Workshop6.pdf" target="_blank" class="btn btn-github">
-                        <i class="fas fa-file-pdf"></i>View
+                        <i class="fas fa-file-pdf"></i>Consulter
                     </a>
                     
                 </div>
@@ -288,11 +288,11 @@
                 <span class="card-number">7</span>
                 <div>
                     <div class="card-icon"><i class="fas fa-code"></i></div>
-                    <h3>Workshop 7 - Advanced SQL: MySQL Procedures, Functions, and Triggers</h3>
+                    <h3>Atelier 7 – SQL avancé : procédures, fonctions et déclencheurs MySQL</h3>
                 </div>
                 <div class="card-buttons">
                     <a href="/docs/M203/Rapport_Workshop7.pdf" target="_blank" class="btn btn-github">
-                        <i class="fas fa-file-pdf"></i>View
+                        <i class="fas fa-file-pdf"></i>Consulter
                     </a>
                     
                 </div>
@@ -306,47 +306,73 @@
                 </div>
                 <div class="card-buttons">
                     <a href="/docs/M203/Rapport_EFF.pdf" target="_blank" class="btn btn-github">
-                        <i class="fas fa-file-pdf"></i>View
+                        <i class="fas fa-file-pdf"></i>Consulter
                     </a>
                     
                 </div>
             </div>
-            <!-- MongoDB Workshop 1 -->
+            <!-- Atelier MongoDB 1 -->
             <div class="card">
                 <span class="card-number">9</span>
                 <div>
                     <div class="card-icon"><i class="fas fa-database"></i></div>
-                    <h3>Workshop 1 - MongoDB</h3>
+                    <h3>Atelier 1 – MongoDB</h3>
                 </div>
                 <div class="card-buttons">
                     <a href="/docs/M203/Rapport%20Atelier%201%20MongoDB.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-github">
-                        <i class="fas fa-file-pdf"></i>View
+                        <i class="fas fa-file-pdf"></i>Consulter
                     </a>
                 </div>
             </div>
-            <!-- MongoDB Workshop 2 -->
+            <!-- Atelier MongoDB 2 -->
             <div class="card">
                 <span class="card-number">10</span>
                 <div>
                     <div class="card-icon"><i class="fas fa-database"></i></div>
-                    <h3>Workshop 2 - MongoDB</h3>
+                    <h3>Atelier 2 – MongoDB</h3>
                 </div>
                 <div class="card-buttons">
                     <a href="/docs/M203/Rapport%20Atelier%202%20MongoDB.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-github">
-                        <i class="fas fa-file-pdf"></i>View
+                        <i class="fas fa-file-pdf"></i>Consulter
                     </a>
                 </div>
             </div>
-            <!-- MongoDB Workshop 3 -->
+            <!-- Atelier MongoDB 3 -->
             <div class="card">
                 <span class="card-number">11</span>
                 <div>
                     <div class="card-icon"><i class="fas fa-database"></i></div>
-                    <h3>Workshop 3 - MongoDB</h3>
+                    <h3>Atelier 3 – MongoDB</h3>
                 </div>
                 <div class="card-buttons">
                     <a href="/docs/M203/Rapport%20Atelier%203%20MongoDB.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-github">
-                        <i class="fas fa-file-pdf"></i>View
+                        <i class="fas fa-file-pdf"></i>Consulter
+                    </a>
+                </div>
+            </div>
+            <!-- Atelier MongoDB 4 -->
+            <div class="card">
+                <span class="card-number">12</span>
+                <div>
+                    <div class="card-icon"><i class="fas fa-database"></i></div>
+                    <h3>Atelier 4 – MongoDB</h3>
+                </div>
+                <div class="card-buttons">
+                    <a href="/docs/M203/Rapport%20Atelier%204%20MongoDB.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-github">
+                        <i class="fas fa-file-pdf"></i>Consulter
+                    </a>
+                </div>
+            </div>
+            <!-- Atelier MongoDB 5 -->
+            <div class="card">
+                <span class="card-number">13</span>
+                <div>
+                    <div class="card-icon"><i class="fas fa-database"></i></div>
+                    <h3>Atelier 5 – MongoDB</h3>
+                </div>
+                <div class="card-buttons">
+                    <a href="/docs/M203/Rapport%20Atelier%205%20MongoDB.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-github">
+                        <i class="fas fa-file-pdf"></i>Consulter
                     </a>
                 </div>
             </div>
