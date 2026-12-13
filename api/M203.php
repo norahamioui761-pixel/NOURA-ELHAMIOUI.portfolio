@@ -376,6 +376,33 @@
                     </a>
                 </div>
             </div>
+            <!-- Atelier MongoDB 6 -->
+            <div class="card">
+                <span class="card-number">14</span>
+                <div>
+                    <div class="card-icon"><i class="fas fa-database"></i></div>
+                    <h3>Atelier 6 – MongoDB</h3>
+                </div>
+                <div class="card-buttons">
+                    <a href="/docs/M203/Rapport%20Atelier%206%20MongoDB.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-github">
+                        <i class="fas fa-file-pdf"></i>Consulter
+                    </a>
+                </div>
+            </div>
+             <!-- Atelier MongoDB 7 -->
+            <div class="card">
+                <span class="card-number">15</span>
+                <div>
+                    <div class="card-icon"><i class="fas fa-database"></i></div>
+                    <h3>Atelier 7 –  EFF</h3>
+                </div>
+                <div class="card-buttons">
+                    <a href="/docs/M203/at7mongodb.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-github">
+                        <i class="fas fa-file-pdf"></i>Consulter
+                    </a>
+                </div>
+            </div>
+
 
             
 
