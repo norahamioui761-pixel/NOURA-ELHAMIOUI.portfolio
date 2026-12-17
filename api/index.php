@@ -2412,10 +2412,8 @@
                 Créer des interfaces et développer la partie visible des applications web.
             </p>
 
-            <span class="module-code">
-                M204
-            </span>
-            <span class="module-code module-pending">À venir</span>
+            
+             <a href="M204.php" class="module-code">Voir les détails</a>
 
         </div>
 
