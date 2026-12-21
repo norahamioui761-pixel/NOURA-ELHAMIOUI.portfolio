@@ -213,6 +213,48 @@
                     
                 </div>
             </div>
+            <!-- Card 2 -->
+            <div class="card">
+                <span class="card-number">2</span>
+                <div>
+                    <div class="card-icon"><i class="fas fa-code"></i></div>
+                    <h3>Atelier 2 – Jeu pierre, papier, ciseaux</h3>
+                </div>
+                <div class="card-buttons">
+                    <a href="/docs/M204/rapport_atelier2_pierre_feuille_ciseaux.pdf" target="_blank" class="btn btn-github">
+                        <i class="fas fa-file-pdf"></i>Consulter
+                    </a>
+                    
+                </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="card">
+                <span class="card-number">3</span>
+                <div>
+                    <div class="card-icon"><i class="fas fa-code"></i></div>
+                    <h3>Atelier 3 – Al-Qur'ān Al-Karīm : JavaScript, API et application Web</h3>
+                </div>
+                <div class="card-buttons">
+                    <a href="/docs/M204/rapport_atelier3_quran_app.pdf" target="_blank" class="btn btn-github">
+                        <i class="fas fa-file-pdf"></i>Consulter
+                    </a>
+                    
+                </div>
+            </div>
+             <!-- Card 4 -->
+            <div class="card">
+                <span class="card-number">1</span>
+                <div>
+                    <div class="card-icon"><i class="fas fa-code"></i></div>
+                    <h3>Atelier 1 – Présentation de React</h3>
+                </div>
+                <div class="card-buttons">
+                    <a href="/docs/M204/Rapport_Atelier1_React_FruityApp.pdf" target="_blank" class="btn btn-github">
+                        <i class="fas fa-file-pdf"></i>Consulter
+                    </a>
+                    
+                </div>
+            </div>
            
            
            
