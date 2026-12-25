@@ -264,7 +264,7 @@
                 </div>
                 <div class="card-buttons">
                     <a href="https://atelier2-1fc96e.gitlab.io/" target="_blank" class="btn btn-github">
-                        <i class="fas fa-file-pdf"></i>Consulter
+                        <i class="fab fa-gitlab"></i>Consulter
                     </a>
                     
                 </div>
