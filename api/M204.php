@@ -241,6 +241,9 @@
                     <a href="/docs/M204/rapport_atelier3_quran_app.pdf" target="_blank" class="btn btn-github">
                         <i class="fas fa-file-pdf"></i>Consulter
                     </a>
+                    <a href="https://quran-app-zeta-lac.vercel.app/" target="_blank" class="btn btn-github">
+                        <svg aria-hidden="true" width="15" height="15" viewBox="0 0 76 65" fill="currentColor"><path d="M38 0 76 65H0z"/></svg>Vercel
+                    </a>
                     
                 </div>
             </div>
