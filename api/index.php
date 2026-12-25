@@ -2588,6 +2588,41 @@
             </div>
 
         </div>
+        <!-- PROJECT 3 -->
+        <div class="project-card">
+
+            <div class="project-image">
+                <img src="/images/Acheto.jpeg"
+                     alt="Site de commerce en ligne">
+            </div>
+
+            <h3>
+                Jeu pierre, papier, ciseaux
+            </h3>
+
+            <p>
+               Jeu web interactif permettant de jouer contre
+                l’ordinateur avec choix aléatoire, gestion des résultats, scores, nombre 
+                de parties et réinitialisation.
+            </p>
+
+            <div class="project-tags">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript ES6</span>
+            </div>
+
+            <div class="project-buttons">
+
+                <a href="https://jeu-pierre-feuille-ciseaux.vercel.app/"
+                   target="_blank"
+                   class="project-btn demo-btn">
+                    Voir 
+                </a>
+
+            </div>
+
+        </div>
 
 
 
