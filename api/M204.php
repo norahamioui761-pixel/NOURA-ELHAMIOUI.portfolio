@@ -255,6 +255,20 @@
                     
                 </div>
             </div>
+            <!-- Card 2 -->
+            <div class="card">
+                <span class="card-number">2</span>
+                <div>
+                    <div class="card-icon"><i class="fas fa-code"></i></div>
+                    <h3>Atelier 2 –  Utilisation des props en React</h3>
+                </div>
+                <div class="card-buttons">
+                    <a href="https://atelier2-1fc96e.gitlab.io/" target="_blank" class="btn btn-github">
+                        <i class="fas fa-file-pdf"></i>Consulter
+                    </a>
+                    
+                </div>
+            </div>
            
            
            
