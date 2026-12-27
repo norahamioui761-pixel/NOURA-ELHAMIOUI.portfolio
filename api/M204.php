@@ -249,7 +249,7 @@
             </div>
              <!-- Card 4 -->
             <div class="card">
-                <span class="card-number">1</span>
+                <span class="card-number">4</span>
                 <div>
                     <div class="card-icon"><i class="fas fa-code"></i></div>
                     <h3>Atelier 1 – Présentation de React</h3>
@@ -261,15 +261,29 @@
                     
                 </div>
             </div>
-            <!-- Card 2 -->
+            <!-- Card 5 -->
             <div class="card">
-                <span class="card-number">2</span>
+                <span class="card-number">5</span>
                 <div>
                     <div class="card-icon"><i class="fas fa-code"></i></div>
                     <h3>Atelier 2 –  Utilisation des props en React</h3>
                 </div>
                 <div class="card-buttons">
                     <a href="https://atelier2-1fc96e.gitlab.io/" target="_blank" class="btn btn-github">
+                        <i class="fab fa-gitlab"></i>Consulter
+                    </a>
+                    
+                </div>
+            </div>
+            <!-- Card 6 -->
+            <div class="card">
+                <span class="card-number">6</span>
+                <div>
+                    <div class="card-icon"><i class="fas fa-code"></i></div>
+                    <h3>Atelier 3 –  Les hooks en React : useState</h3>
+                </div>
+                <div class="card-buttons">
+                    <a href="https://atelier3-83fe5f.gitlab.io/" target="_blank" class="btn btn-github">
                         <i class="fab fa-gitlab"></i>Consulter
                     </a>
                     
