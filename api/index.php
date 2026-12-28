@@ -2623,6 +2623,47 @@
             </div>
 
         </div>
+        <!-- PROJECT 4 -->
+        <div class="project-card">
+
+            <div class="project-image">
+                <img src="/images/atelier2-javascript.png"
+                     alt="Site de commerce en ligne">
+            </div>
+
+            <h3>
+                Al-Qur'ān Al-Karīm
+            </h3>
+
+            <p>
+               Une application web qui récupère les sourates et les récitants
+                depuis l'API Quran.com. Elle permet de rechercher et 
+                trier les sourates, d'en afficher une au hasard,
+                 de choisir un récitant et d'écouter les récitations grâce
+                  à un lecteur audio intégré.
+            </p>
+
+            <div class="project-tags">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript ES6</span>
+                <span> API REST</span>
+            </div>
+
+            <div class="project-buttons">
+
+                <a href="https://quran-app-zeta-lac.vercel.app/"
+                   target="_blank"
+                   class="project-btn demo-btn">
+                    Voir 
+                </a>
+
+            </div>
+
+        </div>
+
+
+
 
 
 
