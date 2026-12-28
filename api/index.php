@@ -2627,7 +2627,7 @@
         <div class="project-card">
 
             <div class="project-image">
-                <img src="/images/atelier3.png"
+                <img src="/images/atelier3-javascript.png"
                      alt="Site de commerce en ligne">
             </div>
 
