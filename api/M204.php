@@ -303,6 +303,20 @@
                     
                 </div>
             </div>
+            <!-- Card 8 -->
+            <div class="card">
+                <span class="card-number">8</span>
+                <div>
+                    <div class="card-icon"><i class="fas fa-code"></i></div>
+                    <h3>Atelier 5 – Utilisation du hook useEffect et appels API avec Axios </h3>
+                </div>
+                <div class="card-buttons">
+                    <a href="https://worldquest-two.vercel.app/" target="_blank" class="btn btn-github">
+                        <i class="fab fa-gitlab"></i>Consulter
+                    </a>
+                    
+                </div>
+            </div>
            
            
            
