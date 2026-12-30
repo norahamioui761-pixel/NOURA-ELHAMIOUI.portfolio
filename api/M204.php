@@ -289,6 +289,20 @@
                     
                 </div>
             </div>
+            <!-- Card 7 -->
+            <div class="card">
+                <span class="card-number">7</span>
+                <div>
+                    <div class="card-icon"><i class="fas fa-code"></i></div>
+                    <h3>Atelier 4 –   Rendu conditionnel, boutons radio et select</h3>
+                </div>
+                <div class="card-buttons">
+                    <a href="https://atelier4-react-b96d6c.gitlab.io/" target="_blank" class="btn btn-github">
+                        <i class="fab fa-gitlab"></i>Consulter
+                    </a>
+                    
+                </div>
+            </div>
            
            
            
